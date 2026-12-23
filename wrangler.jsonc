@@ -1,0 +1,33 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Must match the Worker's name in the Cloudflare dashboard, or the build is refused.
+  "name": "bssweettreats",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+
+  // The website files. The Worker code only runs for /api/* (the order form).
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+
+  "routes": [
+    { "pattern": "bssweettreats.elsomlabs.com", "custom_domain": true }
+  ],
+
+  // Sends order emails. On the Workers Free plan it can only send to
+  // addresses verified under Email Service > Email Routing > Destination Addresses.
+  "send_email": [
+    { "name": "EMAIL" }
+  ],
+
+  "vars": {
+    "FROM_EMAIL": "orders@bssweettreats.elsomlabs.com",
+    "FROM_NAME": "B's Sweet Treats website"
+  },
+
+  // TO_EMAIL (where orders go) is set in the dashboard under Settings > Variables and Secrets.
+  // keep_vars stops deploys from deleting it.
+  "keep_vars": true
+}
