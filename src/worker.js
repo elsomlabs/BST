@@ -134,14 +134,17 @@ async function handleOrder(request, env) {
   ${attachments.length ? `<p style="margin:16px 0 0">${attachments.length} inspiration photo${attachments.length > 1 ? "s" : ""} attached.</p>` : ""}
 </div></body></html>`;
 
-  if (!env.TO_EMAIL || !env.FROM_EMAIL) {
+  // TO_EMAIL can hold several addresses separated by commas, spaces or new lines.
+  const recipients = String(env.TO_EMAIL || "").split(/[\s,;]+/).filter((a) => /^\S+@\S+\.\S+$/.test(a));
+
+  if (!recipients.length || !env.FROM_EMAIL) {
     console.error("TO_EMAIL or FROM_EMAIL is not set");
     return json({ error: "Online ordering isn't switched on yet. Please message B on Facebook." }, 503);
   }
 
   try {
     await env.EMAIL.send({
-      to: env.TO_EMAIL,
+      to: recipients,
       from: { email: env.FROM_EMAIL, name: env.FROM_NAME || "B's Sweet Treats website" },
       replyTo: { email, name },
       subject,
