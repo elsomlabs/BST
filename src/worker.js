@@ -5,7 +5,11 @@
 const MAX_PHOTOS = 4;
 const MAX_TOTAL_BYTES = 20 * 1024 * 1024; // keep well under the 25 MiB email limit
 
-const PACKAGES = { small: "Small package ($85)", medium: "Medium package ($110)", large: "Large package ($135)" };
+const PACKAGES = [
+  ["package_small", "Small package ($85)"],
+  ["package_medium", "Medium package ($110)"],
+  ["package_large", "Large package ($135)"],
+];
 const ITEMS = [
   ["dozen_oreos", "Dipped Oreos"],
   ["dozen_pretzels", "Dipped pretzels"],
@@ -35,6 +39,13 @@ function prettyDate(iso) {
   return d.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 }
 
+function prettyTime(t) {
+  const m = /^(\d{2}):(\d{2})$/.exec(t || "");
+  if (!m) return t || "";
+  const h = +m[1];
+  return `${((h + 11) % 12) + 1}:${m[2]} ${h < 12 ? "AM" : "PM"}`;
+}
+
 async function handleOrder(request, env) {
   let fd;
   try {
@@ -60,11 +71,17 @@ async function handleOrder(request, env) {
 
   const mode = clean(fd.get("mode"), 20);
   const rush = clean(fd.get("rush"), 5) === "yes";
+  const delivery = clean(fd.get("fulfilment"), 20) === "Delivery";
+  const whenText = [prettyDate(clean(fd.get("pickup_date"), 20)), prettyTime(clean(fd.get("pickup_time"), 10))].filter(Boolean).join(" at ") || "Not given";
 
   // What they ordered
   const orderLines = [];
   if (mode === "package") {
-    orderLines.push(PACKAGES[clean(fd.get("package"), 20)] || "Package (not chosen)");
+    for (const [key, label] of PACKAGES) {
+      const n = parseInt(fd.get(key), 10) || 0;
+      if (n > 0) orderLines.push(`${label} x ${n}`);
+    }
+    if (!orderLines.length) orderLines.push("Package (none chosen)");
   } else {
     for (const [key, label] of ITEMS) {
       const n = parseInt(fd.get(key), 10) || 0;
@@ -79,12 +96,14 @@ async function handleOrder(request, env) {
   const rows = [
     ["Event date", prettyDate(eventDate) + (rush ? "  (RUSH: under 7 days, +$25)" : "")],
     ["Event type", clean(fd.get("event_type"), 60)],
-    ["Pickup time", clean(fd.get("pickup_time"), 200) || "Not given"],
+    ["Delivery or pickup", delivery ? "Delivery (fee by distance)" : "Pickup"],
+    ["Delivery address", delivery ? clean(fd.get("address"), 300) || "Not given" : ""],
+    [delivery ? "Delivery date and time" : "Pickup date and time", whenText],
     ["Order", orderLines.join("\n")],
     ["Pretzel style", clean(fd.get("pretzel_style"), 40)],
     ["Cake pop flavours", flavours.join(", ")],
     ["Chocolate", clean(fd.get("chocolate"), 40)],
-    ["Colours", `${clean(fd.get("colours"), 200) || "Not given"} (${clean(fd.get("colour_count"), 5) || "1-2"})`],
+    ["Colors", `${clean(fd.get("colours"), 200) || "Not given"} (${clean(fd.get("colour_count"), 5) || "1-2"})`],
     ["Add-ons", addons.join(", ") || "None"],
     ["Custom design", custom ? clean(fd.get("custom_design"), 3000) || "Yes (no description)" : "No"],
     ["Starting estimate", clean(fd.get("estimate"), 40)],

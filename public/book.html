@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book an order | B's Sweet Treats</title>
+<meta name="description" content="Request a quote for chocolate-dipped treats for your event. Pickup or local delivery in North Aurora / Batavia, IL.">
+<meta property="og:title" content="Book an order | B's Sweet Treats">
+<meta property="og:description" content="Request a quote for chocolate-dipped treats for your event. Pickup or local delivery in North Aurora / Batavia, IL.">
+<meta property="og:image" content="https://bssweettreats.elsomlabs.com/img/og.webp">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-book">
+<div class="top"><header class="site-head"><a class="brand" href="./"><img src="logo.png" alt="" width="720" height="720">B's Sweet Treats</a><nav aria-label="Main"><div class="links" id="navLinks"><a href="./">Home</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a class="mob-only" href="book.html" aria-current="page">Book an order</a></div><a class="btn" href="book.html" aria-current="page">Book an order</a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="navLinks"><i aria-hidden="true"></i>Menu</button></nav></header></div>
+<section class="band book" id="book">
+  <div class="wrap">
+    <div class="sec-head">
+      <h1 class="h2">Book an order</h1>
+      <p>Tell B what you need. She'll email you a quote with your final price, and a 50% non-refundable Zelle deposit gets your treats started.</p>
+    </div>
+
+    <div class="book-grid" id="bookGrid">
+      <form id="orderForm" novalidate>
+        <fieldset>
+          <legend>Your event</legend>
+          <div class="row">
+            <div class="field">
+              <label for="evDate">Event date</label>
+              <input type="date" id="evDate" name="event_date" required>
+            </div>
+            <div class="field">
+              <label for="evType">Event type</label>
+              <select id="evType" name="event_type">
+                <option>Birthday</option><option>Baby shower</option><option>Bridal shower</option><option>Wedding</option><option>Graduation</option><option>Holiday party</option><option>Work event</option><option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="rush hidden" id="rushMsg" role="status"></div>
+          <div class="field">
+            <span class="lbl" id="ffLbl">Delivery or pickup</span>
+            <div class="seg" role="radiogroup" aria-labelledby="ffLbl">
+              <label><input type="radio" name="fulfilment" value="Pickup" checked><span>Pickup <em>North Aurora / Batavia</em></span></label>
+              <label><input type="radio" name="fulfilment" value="Delivery"><span>Delivery <em>fee by distance</em></span></label>
+            </div>
+          </div>
+          <div class="field hidden" id="addrBox">
+            <label for="address">Delivery address</label>
+            <input type="text" id="address" name="address" autocomplete="street-address" placeholder="Street, city and ZIP code">
+            <span class="hint">The delivery fee depends on the distance. B adds it to your quote.</span>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="pickDate" id="pickDateLbl">Preferred pickup date</label>
+              <input type="date" id="pickDate" name="pickup_date">
+            </div>
+            <div class="field">
+              <label for="pickTime" id="pickTimeLbl">Preferred pickup time</label>
+              <input type="time" id="pickTime" name="pickup_time">
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your treats</legend>
+          <div class="field">
+            <span class="lbl" id="modeLbl">How would you like to order?</span>
+            <div class="seg" role="radiogroup" aria-labelledby="modeLbl">
+              <label><input type="radio" name="mode" value="package" checked><span>Party package</span></label>
+              <label><input type="radio" name="mode" value="dozen"><span>By the dozen</span></label>
+            </div>
+          </div>
+
+          <div class="field" id="pkgBox">
+            <span class="lbl">How many of each package?</span>
+            <div class="qty-grid" id="pkgGrid"></div>
+          </div>
+
+          <div class="field hidden" id="dozBox">
+            <span class="lbl">Dozens of each</span>
+            <div class="qty-grid" id="qtyGrid"></div>
+          </div>
+
+          <div class="field" id="pretzelBox">
+            <span class="lbl" id="pzLbl">Pretzel style</span>
+            <div class="seg" role="radiogroup" aria-labelledby="pzLbl">
+              <label><input type="radio" name="pretzel_style" value="Rods" checked><span>Rods</span></label>
+              <label><input type="radio" name="pretzel_style" value="Traditional twists"><span>Traditional twists</span></label>
+              <label><input type="radio" name="pretzel_style" value="Mix of both"><span>Mix of both</span></label>
+            </div>
+          </div>
+
+          <div class="field hidden" id="flavourBox">
+            <span class="lbl" id="flLbl">Cake pop flavours <span class="hint">(pick any)</span></span>
+            <div class="seg" aria-labelledby="flLbl">
+              <label><input type="checkbox" name="flavours" value="Vanilla"><span>Vanilla</span></label>
+              <label><input type="checkbox" name="flavours" value="Chocolate"><span>Chocolate</span></label>
+              <label><input type="checkbox" name="flavours" value="Funfetti"><span>Funfetti</span></label>
+              <label><input type="checkbox" name="flavours" value="Red velvet"><span>Red velvet</span></label>
+              <label><input type="checkbox" name="flavours" value="Strawberry"><span>Strawberry</span></label>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="lbl" id="chLbl">Chocolate</span>
+            <div class="seg" role="radiogroup" aria-labelledby="chLbl">
+              <label><input type="radio" name="chocolate" value="Milk chocolate" checked><span>Milk</span></label>
+              <label><input type="radio" name="chocolate" value="White chocolate"><span>White</span></label>
+              <label><input type="radio" name="chocolate" value="Mix of both"><span>Mix of both</span></label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>How it looks</legend>
+          <div class="row">
+            <div class="field">
+              <label for="colours">Your colors</label>
+              <input type="text" id="colours" name="colours" placeholder="For example, baby blue and silver">
+            </div>
+            <div class="field">
+              <span class="lbl" id="ncLbl">How many colors?</span>
+              <div class="seg" role="radiogroup" aria-labelledby="ncLbl">
+                <label><input type="radio" name="colour_count" value="1-2" checked><span>1–2 <em>included</em></span></label>
+                <label><input type="radio" name="colour_count" value="3+"><span>3 or more <em>+$10</em></span></label>
+              </div>
+            </div>
+          </div>
+          <div class="field">
+            <span class="lbl" id="fnLbl">Finishes and add-ons <span class="hint" id="perHint">(once per package)</span></span>
+            <div class="seg" aria-labelledby="fnLbl">
+              <label><input type="checkbox" name="addons" value="marble"><span>Marble <em>+$7</em></span></label>
+              <label><input type="checkbox" name="addons" value="splatter"><span>Gold / silver splatter <em>+$3</em></span></label>
+              <label><input type="checkbox" name="addons" value="sprinkles"><span>Sprinkles / pearls <em>+$3</em></span></label>
+              <label><input type="checkbox" name="addons" value="molds"><span>Molds <em>+$5–$7</em></span></label>
+              <label><input type="checkbox" name="addons" value="wrapped"><span>Individually wrapped <em>+$10</em></span></label>
+            </div>
+          </div>
+          <div class="field">
+            <span class="lbl" id="cdLbl">Custom design?</span>
+            <div class="seg" role="radiogroup" aria-labelledby="cdLbl">
+              <label><input type="radio" name="custom" value="no" checked><span>No</span></label>
+              <label><input type="radio" name="custom" value="yes"><span>Yes, I have an idea</span></label>
+            </div>
+          </div>
+          <div class="field hidden" id="customBox">
+            <label for="customText">Describe your design</label>
+            <textarea id="customText" name="custom_design" placeholder="Theme, characters, lettering, anything B should know"></textarea>
+            <span class="hint">B prices custom designs after talking it through with you.</span>
+          </div>
+          <div class="field">
+            <span class="lbl">Inspiration photos <span class="hint">(optional, up to 4)</span></span>
+            <label class="drop" for="photos"><input type="file" id="photos" accept="image/*" multiple>Add photos of looks you love</label>
+            <div class="thumbs" id="thumbs"></div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your details</legend>
+          <div class="row">
+            <div class="field"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" required></div>
+            <div class="field"><label for="phone">Phone</label><input type="tel" id="phone" name="phone" autocomplete="tel" required></div>
+          </div>
+          <div class="field"><label for="email">Email <span class="hint">(B sends your quote here)</span></label><input type="email" id="email" name="email" autocomplete="email" required></div>
+          <div class="field"><label for="notes">Anything else?</label><textarea id="notes" name="notes" placeholder="Allergies, how many guests, questions for B"></textarea></div>
+          <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label for="company">Company</label><input type="text" id="company" name="company" tabindex="-1" autocomplete="off"></div>
+          <p class="err hidden" id="formErr" role="alert"></p>
+        </fieldset>
+      </form>
+
+      <aside class="summary" aria-live="polite">
+        <h3>Your starting estimate</h3>
+        <ul class="sum-lines" id="sumLines"><li class="empty">Choose a package or some treats to see your estimate.</li></ul>
+        <div class="total"><span>Starting at</span><b id="sumTotal">$0</b></div>
+        <p class="small">B confirms your final price by email. Custom designs are priced with you, and any delivery fee is added to your quote. A 50% non-refundable deposit by Zelle starts your order.</p>
+        <button class="btn" type="submit" form="orderForm" id="sendBtn">Send my order request</button>
+      </aside>
+    </div>
+
+    <div class="done hidden" id="doneBox" tabindex="-1">
+      <h3>Request ready</h3>
+      <p id="doneText"></p>
+      <p class="preview">This preview couldn't send your request. Please try again on the live site.</p>
+      <button class="btn ghost" type="button" id="againBtn">Start another request</button>
+    </div>
+  </div>
+</section>
+
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="logo.png" alt="B's Sweet Treats logo" loading="lazy">
+      <div>
+        <h2>Sweet treats made to indulge.</h2>
+        <p>Chocolate-dipped treats made to order. Pickup or local delivery from North Aurora / Batavia, Illinois.</p>
+      </div>
+      <a class="btn" href="book.html">Book an order</a>
+    </div>
+    <div class="foot-base">
+      <span>&copy; 2026 B's Sweet Treats</span><span class="foot-links"><a href="pricing.html">Pricing</a> <a href="book.html">Book an order</a> <a href="faq.html">FAQ</a></span>
+      <span>Order at least 7 days ahead &middot; 50% non-refundable deposit by Zelle</span>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>

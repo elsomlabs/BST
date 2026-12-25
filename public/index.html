@@ -3,431 +3,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>B's Sweet Treats | Dipped treats for parties in North Aurora and Batavia</title>
-<meta name="description" content="Chocolate-dipped Oreos, pretzels, cake pops and Rice Krispies treats made to order for your party. Pickup in North Aurora / Batavia, IL.">
+<title>B's Sweet Treats | Custom chocolate-dipped treats in North Aurora and Batavia</title>
+<meta name="description" content="Custom chocolate-dipped Oreos, pretzels, cake pops and Rice Krispies treats made to order for your event. Pickup or local delivery in North Aurora / Batavia, IL.">
 <meta property="og:title" content="B's Sweet Treats">
-<meta property="og:description" content="Dipped treats made to order for your party. Pickup in North Aurora / Batavia.">
+<meta property="og:description" content="Custom chocolate-dipped Oreos, pretzels, cake pops and Rice Krispies treats made to order for your event. Pickup or local delivery in North Aurora / Batavia, IL.">
 <meta property="og:image" content="https://bssweettreats.elsomlabs.com/img/og.webp">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-/*
-VOICE: playful sweet-shop, confident, made to order
-IDEA: B's dipping station: a cake pop twisted through blue marble as you scroll
-PICTURE: eight photographed frames of the dip, cross-faded by scroll
-COLOUR and TYPE: baby blue lead, chocolate accent, navy close; Shrikhand display, Familjen Grotesk body
-LAYOUT: pinned photo hero, packages, menu, add-ons, gallery, dripped navy steps, order form, FAQ, footer
-*/
-:root{
-  --sky:#6EC8F5;--sky-lt:#B4E5FC;--sky-dk:#47AEE6;--pale:#EAF7FE;--white:#EAEEF3;--grey:#EAEEF3;
-  --navy:#0D3B66;--navy-2:#164A7C;--ink-2:#123F6B;--muted-ink:#4A6B8A;
-  --choc:#642305;--choc-dk:#3A1406;--choc-lt:#8A3A12;
-  --cream:#F3E3D9;--muted:#D7BBA9;
-  --display:'Shrikhand',Georgia,serif;
-  --body:'Familjen Grotesk',system-ui,sans-serif;
-}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:20px}
-body{margin:0;font:17px/1.55 var(--body);color:var(--navy);background:var(--pale);overflow-x:clip;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%;height:auto}
-a{color:inherit}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,label:focus-within{outline:3px solid var(--navy);outline-offset:3px}
-.btn{display:inline-block;border:0;cursor:pointer;font:700 17px/1 var(--body);background:var(--choc);color:#fff;text-decoration:none;border-radius:999px;padding:16px 28px;white-space:nowrap;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(100,35,5,.3)}
-.btn:active{transform:translateY(0)}
-.btn.ghost{background:transparent;color:var(--choc);box-shadow:inset 0 0 0 2px var(--choc)}
-.btn.ghost:hover{background:var(--choc);color:#fff}
-.band{padding:96px 64px}
-.wrap{max-width:1312px;margin:0 auto}
-.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px 40px;flex-wrap:wrap;margin-bottom:40px}
-.sec-head h2{margin:0;font:400 clamp(40px,5vw,64px)/1 var(--display)}
-.sec-head p{margin:0;font-size:18px;max-width:460px;color:var(--ink-2)}
-
-/* ---------- HERO ---------- */
-.hero-wrap{position:relative;height:420vh}
-.hero{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--pale)}
-.hero-grid{position:relative;height:100%;display:grid;grid-template-rows:auto minmax(0,1fr)}
-.frames{position:absolute;inset:0;transform-origin:62% 45%}
-.frames img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%;opacity:0}
-.frames img.f0{opacity:1}
-.scrim{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(234,247,254,.92) 0%,rgba(234,247,254,.75) 30%,rgba(234,247,254,0) 52%)}
-.site-head{position:relative;z-index:4;padding:24px 64px;display:flex;align-items:center;justify-content:flex-end;gap:20px}
-.site-head img{width:80px;height:80px;border-radius:50%;box-shadow:0 0 0 5px rgba(255,255,255,.7)}
-.site-head nav{display:flex;align-items:center;gap:28px;font-size:17px;font-weight:500;background:rgba(234,238,243,.7);padding:8px 8px 8px 24px;border-radius:999px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-.site-head nav a{text-decoration:none;color:var(--navy)}
-.site-head nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:4px}
-.site-head nav a.btn{padding:12px 22px;font-size:16px;color:#fff}
-.hero-body{position:relative;z-index:2;display:flex;align-items:center;padding:0 64px 56px}
-.copy{display:flex;flex-direction:column;gap:26px;max-width:560px}
-.hero-logo{width:clamp(190px,min(23vw,36vh),340px);height:auto;border-radius:50%;box-shadow:0 18px 40px -12px rgba(13,59,102,.4);margin:max(-112px,-11.5vh) 0 0}
-.copy h1{margin:0;font:400 clamp(54px,7.4vw,120px)/.98 var(--display);letter-spacing:-.01em;color:var(--navy)}
-.copy h1 span{display:block}
-.copy p{margin:0;font-size:21px;line-height:1.5;color:var(--ink-2);max-width:470px}
-.cta-row{display:flex;align-items:center;gap:14px 24px;flex-wrap:wrap}
-.cta-row .btn{font-size:20px;padding:19px 36px;box-shadow:0 10px 30px rgba(100,35,5,.28)}
-.cta-row small{font-size:16px;color:var(--ink-2);font-weight:500}
-.media{display:contents}
-.sticker{position:absolute;z-index:3;left:79%;top:31%;background:var(--grey);color:var(--navy);font-weight:700;font-size:19px;line-height:1.2;padding:14px 20px;border-radius:18px;transform:rotate(8deg) scale(.6);opacity:0;box-shadow:0 10px 24px rgba(13,59,102,.2);border:2px dashed var(--sky);pointer-events:none;white-space:nowrap}
-.sticker b{display:block;color:var(--choc)}
-.sticker-n{display:none}
-.cue{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600;color:var(--navy);background:rgba(234,238,243,.8);padding:8px 16px 8px 12px;border-radius:999px;transition:opacity .35s ease;z-index:5;pointer-events:none}
-.cue svg{width:16px;height:22px;animation:cue-drip 1.4s ease-in-out infinite}
-.cue.gone{opacity:0}
-@keyframes cue-drip{0%,100%{transform:translateY(-3px) scaleY(.85)}50%{transform:translateY(3px) scaleY(1.1)}}
-
-/* ---------- PACKAGES ---------- */
-.packages{background:var(--pale)}
-.pk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;align-items:stretch}
-.pk{position:relative;background:var(--choc);color:#fff;border-radius:24px;padding:14px;display:flex;flex-direction:column;gap:20px;box-shadow:0 18px 0 -6px var(--sky)}
-.pk.lg{background:var(--choc-dk);transform:translateY(-14px)}
-.pk img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#7E300B}
-.pk-body{padding:0 12px 12px;display:flex;flex-direction:column;gap:14px;flex-grow:1}
-.pk-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.pk h3{margin:0;font-size:28px;font-weight:700}
-.price{font:400 52px/1 var(--display);color:var(--sky);white-space:nowrap}
-.pk-items{margin:0;font-size:17px;line-height:1.6;color:var(--cream)}
-.pk-note{margin:0;font-size:15px;color:var(--muted)}
-.pk .btn{margin-top:auto;background:var(--grey);color:var(--choc);text-align:center}
-.save{position:absolute;top:-26px;right:-14px;z-index:2;width:96px;height:96px;border-radius:50%;background:var(--grey);color:var(--choc);display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-12deg);font-weight:700;line-height:1.05;text-align:center;box-shadow:0 6px 16px rgba(13,59,102,.25)}
-.save span:first-child{font-size:14px}.save span:last-child{font:400 28px var(--display)}
-.pk-foot{margin:36px 0 0;font-size:16px;color:var(--muted-ink)}
-
-/* ---------- MENU ---------- */
-.menu{background:var(--grey)}
-.menu-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
-.treat{display:flex;flex-direction:column;gap:14px}
-.treat img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px;background:var(--pale)}
-.treat h3{margin:0;font-size:22px;font-weight:700}
-.treat .per{font:400 30px/1 var(--display);color:var(--choc)}
-.treat .per small{font:500 15px var(--body);color:var(--muted-ink)}
-.treat p{margin:0;font-size:16px;color:var(--ink-2)}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chips span{font-size:13px;font-weight:600;background:var(--pale);color:var(--navy);padding:4px 10px;border-radius:999px}
-.menu-note{margin-top:36px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:17px;background:var(--pale);border-radius:20px;padding:18px 22px}
-.menu-note .dot{display:inline-flex;gap:6px}.menu-note .dot i{width:22px;height:22px;border-radius:50%;display:inline-block}
-
-/* ---------- ADD-ONS ---------- */
-.addons{background:var(--sky);color:var(--navy)}
-.addons-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:center}
-.addons-grid img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:24px;box-shadow:0 20px 40px rgba(13,59,102,.18);background:var(--sky-lt)}
-.price-list{margin:0;padding:0;list-style:none;background:var(--grey);border-radius:24px;padding:10px 28px}
-.price-list li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px dashed rgba(13,59,102,.2);font-size:18px}
-.price-list li:last-child{border-bottom:0}
-.price-list b{font-weight:700;color:var(--choc);white-space:nowrap}
-.price-list small{display:block;font-size:14px;color:var(--muted-ink)}
-.addons .fine{margin:18px 0 0;font-size:16px}
-
-/* ---------- GALLERY ---------- */
-.gallery{background:var(--grey)}
-.gal-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:auto auto;gap:20px}
-.gal-grid figure{margin:0;position:relative;border-radius:22px;overflow:hidden;background:var(--pale)}
-.gal-grid figure:first-child{grid-row:span 2}
-.gal-grid img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
-.gal-grid figure:first-child img{aspect-ratio:auto}
-.gal-grid figcaption{position:absolute;left:14px;bottom:14px;background:rgba(234,238,243,.92);color:var(--navy);font-weight:700;font-size:15px;padding:7px 14px;border-radius:999px}
-.gal-grid figure:last-child{grid-column:2 / span 2}
-.gal-grid figure:last-child img{aspect-ratio:16/6}
-.gal-note{margin:18px 0 0;font-size:14px;color:var(--muted-ink)}
-
-/* ---------- HOW ---------- */
-.how{position:relative;background:var(--navy);color:#fff;padding:96px 64px 96px}
-.drip-edge{position:absolute;top:-1px;left:0;width:100%;height:96px;display:block}
-.how h2{margin:0;font:400 48px/1 var(--display);position:relative}
-.steps{position:relative;margin:96px auto 0;max-width:1312px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:56px}
-.pipe{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:0}
-.pipe path{fill:none;stroke-linecap:round;stroke-linejoin:round}
-.card{position:relative;z-index:1;background:var(--navy-2);border:1px solid rgba(110,200,245,.2);border-radius:24px;padding:72px 24px 28px;display:flex;flex-direction:column;gap:16px;opacity:0;transform:translateY(34px) scale(.86);transition:transform .65s cubic-bezier(.34,1.56,.64,1),opacity .3s ease}
-.card.on{opacity:1;transform:none}
-.num{position:absolute;top:-64px;left:18px;font:400 112px/1 var(--display);color:transparent;-webkit-text-stroke:3px var(--sky);pointer-events:none}
-.card svg.icon{width:92px;height:92px;display:block}
-.card p{margin:0;font-size:17px;line-height:1.55;color:#D8ECF8}
-.badge{position:absolute;top:-16px;right:-12px;background:var(--choc);color:#fff;font-size:14px;font-weight:700;padding:8px 12px;border-radius:12px;transform:rotate(8deg);box-shadow:0 6px 14px rgba(0,0,0,.25);white-space:nowrap}
-.pill{align-self:flex-start;font-size:14px;color:#A9C6DE;background:rgba(234,238,243,.07);border:1px solid rgba(169,198,222,.25);padding:5px 12px;border-radius:999px}
-.burst{position:absolute;top:22px;left:50%;width:0;height:0;pointer-events:none}
-.burst i{position:absolute;width:12px;height:4px;border-radius:2px;left:-6px;top:-2px;opacity:0}
-.card.on .burst i{animation:burst .75s cubic-bezier(.2,.7,.3,1) .12s both}
-@keyframes burst{0%{opacity:1;transform:translate(0,0) rotate(0)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--r))}}
-.how-end{position:relative;margin-top:80px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
-.how-end .btn{font-size:20px;padding:19px 40px}
-.how-end p{margin:0;color:#D8ECF8;font-size:17px}
-
-/* ---------- ORDER FORM ---------- */
-.book{background:var(--pale)}
-.book-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;align-items:start}
-form{display:flex;flex-direction:column;gap:28px}
-fieldset{border:0;margin:0;padding:28px;background:var(--grey);border-radius:24px;display:flex;flex-direction:column;gap:18px}
-legend{float:left;width:100%;padding:0;margin:0 0 4px;font:400 28px/1.1 var(--display);color:var(--navy)}
-legend+*{clear:both}
-.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.field{display:flex;flex-direction:column;gap:6px}
-.field>label,.field>.lbl{font-size:15px;font-weight:700}
-.field .hint{font-size:14px;color:var(--muted-ink);font-weight:400}
-input[type=text],input[type=email],input[type=tel],input[type=date],input[type=number],select,textarea{font:16px var(--body);color:var(--navy);background:var(--pale);border:2px solid transparent;border-radius:14px;padding:13px 14px;min-height:50px;width:100%}
-input:focus,select:focus,textarea:focus{border-color:var(--sky);outline:none;background:var(--grey)}
-textarea{min-height:110px;resize:vertical}
-.seg{display:flex;flex-wrap:wrap;gap:10px}
-.seg label{position:relative;cursor:pointer}
-.seg input{position:absolute;opacity:0;inset:0;cursor:pointer}
-.seg span{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 18px;border-radius:999px;background:var(--pale);font-weight:600;font-size:16px;border:2px solid transparent;transition:background .15s,border-color .15s}
-.seg input:checked+span{background:var(--navy);color:#fff}
-.seg input:focus-visible+span{border-color:var(--sky)}
-.seg span em{font-style:normal;font-weight:500;opacity:.75;font-size:14px}
-.qty-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.qty{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px;background:var(--pale);border-radius:16px;padding:12px 14px}
-.qty .name{font-weight:700;font-size:16px}.qty .name small{display:block;font-weight:500;color:var(--muted-ink);font-size:14px}
-.stepper{display:flex;align-items:center;gap:4px;background:var(--grey);border-radius:999px;padding:3px}
-.stepper button{width:40px;height:40px;border-radius:50%;border:0;background:var(--pale);color:var(--navy);font:700 20px var(--body);cursor:pointer}
-.stepper button:hover{background:var(--sky-lt)}
-.stepper output{min-width:28px;text-align:center;font-weight:700}
-.sub-opts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
-.hidden{display:none!important}
-.rush{display:flex;gap:10px;align-items:flex-start;border-radius:14px;padding:12px 14px;font-size:15px;font-weight:600}
-.rush.ok{background:#E3F6EC;color:#1E5B3A}
-.rush.warn{background:#FCEBDD;color:var(--choc)}
-.drop{border:2px dashed var(--sky);border-radius:16px;padding:18px;text-align:center;background:var(--pale);font-size:15px;cursor:pointer}
-.drop input{display:none}
-.thumbs{display:flex;gap:8px;flex-wrap:wrap}
-.thumbs img{width:72px;height:72px;object-fit:cover;border-radius:10px}
-.err{color:#B3261E;font-size:14px;font-weight:600}
-.summary{position:sticky;top:24px;background:var(--navy);color:#fff;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:16px}
-.summary h3{margin:0;font:400 28px/1.1 var(--display)}
-.sum-lines{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:16px}
-.sum-lines li{display:flex;justify-content:space-between;gap:12px}
-.sum-lines li span:last-child{white-space:nowrap;font-weight:700}
-.sum-lines .empty{color:#A9C6DE}
-.total{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid rgba(255,255,255,.2);padding-top:14px}
-.total b{font:400 44px/1 var(--display);color:var(--sky);white-space:nowrap}
-.summary .small{margin:0;font-size:14px;line-height:1.5;color:#CFE3F3}
-.summary .btn{background:var(--sky);color:var(--navy);text-align:center;font-size:19px}
-.done{background:var(--grey);border-radius:24px;padding:40px;text-align:center;display:flex;flex-direction:column;gap:16px;align-items:center}
-.done h3{margin:0;font:400 40px/1.05 var(--display)}
-.done p{margin:0;max-width:520px;color:var(--ink-2)}
-.done .preview{font-size:14px;background:var(--pale);padding:10px 14px;border-radius:12px}
-
-/* ---------- FAQ ---------- */
-.faq{background:var(--grey)}
-.faq-list{max-width:880px;display:flex;flex-direction:column;gap:12px}
-.faq details{background:var(--pale);border-radius:18px;padding:0 22px}
-.faq summary{cursor:pointer;list-style:none;padding:20px 0;font-weight:700;font-size:19px;display:flex;justify-content:space-between;gap:16px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font:400 26px/1 var(--display);color:var(--choc);transition:transform .2s}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{margin:0 0 20px;color:var(--ink-2);max-width:68ch}
-
-/* ---------- FOOTER ---------- */
-footer{background:var(--choc-dk);color:var(--cream);padding:64px 64px 40px}
-.foot{display:grid;grid-template-columns:auto 1fr auto;gap:32px 48px;align-items:center}
-.foot img{width:96px;height:96px;border-radius:50%}
-.foot h2{margin:0 0 6px;font:400 34px/1.05 var(--display);color:#fff}
-.foot p{margin:0;font-size:16px}
-.foot .btn{background:var(--sky);color:var(--navy)}
-.foot-base{margin-top:40px;padding-top:20px;border-top:1px solid rgba(243,227,217,.2);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
-
-
-/* ---------- MOTION ---------- */
-/* dip-fill buttons */
-.btn{position:relative;overflow:hidden;isolation:isolate;--fill:#6EC8F5;--hink:#0D3B66;
-  --wave:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='12'%3E%3Cpath d='M0 6 Q10 0 20 6 T40 6 V12 H0Z' fill='%236EC8F5'/%3E%3C/svg%3E");
-  transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .3s ease,color .25s ease .05s}
-.btn::before{content:"";position:absolute;left:-20%;right:-20%;bottom:-2px;height:0;z-index:-1;
-  background:linear-gradient(var(--fill),var(--fill)) left bottom/100% calc(100% - 11px) no-repeat,var(--wave) left top/40px 12px repeat-x;
-  transition:height .45s cubic-bezier(.3,.8,.3,1);animation:wave-slide .9s linear infinite paused}
-.btn:hover::before,.btn:focus-visible::before{height:150%;animation-play-state:running}
-.btn:hover,.btn:focus-visible{color:var(--hink);transform:translateY(-3px) rotate(-1deg);box-shadow:0 14px 28px rgba(13,59,102,.25)}
-.btn:active{transform:translateY(1px) scale(.95);transition-duration:.1s}
-.site-head nav a.btn:hover,.site-head nav a.btn:focus-visible{color:var(--hink)}
-@keyframes wave-slide{to{background-position:left bottom,40px top}}
-.summary .btn,.foot .btn,.site-head nav a.btn.alt{--fill:#642305;--hink:#fff;--wave:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='12'%3E%3Cpath d='M0 6 Q10 0 20 6 T40 6 V12 H0Z' fill='%23642305'/%3E%3C/svg%3E")}
-.pk .btn{--fill:#6EC8F5;--hink:#0D3B66}
-.btn.ghost{--fill:#642305;--hink:#fff;--wave:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='12'%3E%3Cpath d='M0 6 Q10 0 20 6 T40 6 V12 H0Z' fill='%23642305'/%3E%3C/svg%3E")}
-.btn.ghost:hover{background:transparent}
-
-/* hero load */
-.copy h1 span,.copy p,.cta-row{opacity:0;transform:translateY(30px)}
-.hero-logo{opacity:0;transform:scale(.6) rotate(-20deg)}
-.loaded .hero-logo{opacity:1;transform:none;transition:opacity .5s ease,transform .9s cubic-bezier(.34,1.56,.64,1)}
-.loaded .copy h1 span,.loaded .copy p,.loaded .cta-row{opacity:1;transform:none;transition:opacity .7s ease,transform .9s cubic-bezier(.2,.9,.25,1.15)}
-.loaded .copy h1 span{transition-delay:.15s}.loaded .copy h1 span:nth-child(2){transition-delay:.27s}
-.loaded .copy p{transition-delay:.42s}.loaded .cta-row{transition-delay:.54s}
-
-/* treat ribbon */
-.ribbon{background:var(--navy);color:#fff;overflow:hidden;padding:18px 0;position:relative;z-index:1}
-.ribbon-track{display:flex;width:max-content;animation:ribbon 28s linear infinite}
-.ribbon:hover .ribbon-track{animation-play-state:paused}
-.ribbon-track span{display:flex;align-items:center;gap:28px;padding-right:28px;font:400 34px/1 var(--display);white-space:nowrap}
-.ribbon-track svg{width:30px;height:12px;flex:none}
-@keyframes ribbon{to{transform:translateX(-50%)}}
-
-/* scroll reveals */
-[data-reveal]{opacity:0;transform:translateY(44px);transition:opacity .6s ease calc(var(--i,0)*90ms),transform .8s cubic-bezier(.2,.9,.25,1.12) calc(var(--i,0)*90ms)}
-[data-reveal].in{opacity:1;transform:none}
-.pk[data-reveal]{transform:perspective(1000px) translateY(80px) rotate(calc((var(--i) - 1)*1.5deg))}
-.pk[data-reveal].in{transform:perspective(1000px) translateY(calc(var(--base) + var(--lift))) rotateX(var(--rx)) rotateY(var(--ry))}
-.gal-grid figure[data-reveal]{transform:none;clip-path:inset(100% 0 0 0 round 22px);transition:clip-path .9s cubic-bezier(.6,0,.2,1) calc(var(--i,0)*120ms),opacity .2s calc(var(--i,0)*120ms)}
-.gal-grid figure[data-reveal].in{clip-path:inset(0 0 0 0 round 22px)}
-.price-list li[data-reveal]{transform:translateX(30px)}
-.price-list li[data-reveal].in{transform:none}
-.sec-head h2{position:relative;padding-bottom:16px}
-.squiggle{position:absolute;left:0;bottom:-6px;width:min(260px,70%);height:18px;overflow:visible}
-.squiggle path{fill:none;stroke:var(--choc);stroke-width:5;stroke-linecap:round;stroke-dasharray:320;stroke-dashoffset:320;transition:stroke-dashoffset 1.1s cubic-bezier(.6,0,.2,1) .35s}
-.addons .squiggle path{stroke:var(--navy)}
-.sec-head.in .squiggle path{stroke-dashoffset:0}
-
-/* party package cards */
-.pk{--rx:0deg;--ry:0deg;--lift:0px;--base:0px;--mx:50%;--my:30%;transform:perspective(1000px) translateY(calc(var(--base) + var(--lift))) rotateX(var(--rx)) rotateY(var(--ry));transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .4s ease;will-change:transform}
-.pk.lg{--base:-14px;transform:perspective(1000px) translateY(calc(var(--base) + var(--lift))) rotateX(var(--rx)) rotateY(var(--ry))}
-.pk.in{transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .4s ease,opacity .6s}
-.pk:hover{--lift:-12px;box-shadow:0 30px 0 -8px var(--sky),0 40px 60px -20px rgba(13,59,102,.45);transition:transform .15s linear,box-shadow .4s ease}
-.pk::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(circle at var(--mx) var(--my),rgba(255,255,255,.28),rgba(255,255,255,0) 45%);opacity:0;transition:opacity .3s}
-.pk:hover::after{opacity:1}
-.pk-media{position:relative;border-radius:14px;overflow:hidden}
-.pk-media img{transition:transform .8s cubic-bezier(.2,.8,.2,1)}
-.pk:hover .pk-media img{transform:scale(1.08)}
-.pk-drips{position:absolute;left:0;right:0;top:-1px;width:100%;height:56px;transform:scaleY(0);transform-origin:top;transition:transform .7s cubic-bezier(.3,1.4,.5,1);z-index:1}
-.pk:hover .pk-drips{transform:scaleY(1)}
-.pk .price{display:inline-block;transition:transform .4s cubic-bezier(.34,1.56,.64,1)}
-.pk:hover .price{transform:scale(1.1) rotate(-2deg)}
-.save{animation:wobble 3.2s ease-in-out infinite}
-@keyframes wobble{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(-4deg) scale(1.05)}}
-
-/* menu + gallery hovers */
-.treat img{transition:transform .6s cubic-bezier(.2,.8,.2,1),box-shadow .4s}
-.treat:hover img{transform:rotate(-1.5deg) scale(1.03);box-shadow:0 18px 30px -12px rgba(13,59,102,.35)}
-.chips span{transition:transform .3s cubic-bezier(.34,1.56,.64,1),background .2s}
-.treat:hover .chips span{transform:translateY(-3px);background:var(--sky-lt)}
-.treat:hover .chips span:nth-child(2){transition-delay:.04s}.treat:hover .chips span:nth-child(3){transition-delay:.08s}.treat:hover .chips span:nth-child(4){transition-delay:.12s}.treat:hover .chips span:nth-child(5){transition-delay:.16s}
-.gal-grid img{transition:transform .9s cubic-bezier(.2,.8,.2,1)}
-.gal-grid figure:hover img{transform:scale(1.06)}
-.gal-grid figcaption{transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
-.gal-grid figure:hover figcaption{transform:translateY(-4px) rotate(-2deg)}
-.price-list li{transition:background .2s,padding .3s}
-.price-list li:hover{background:var(--pale);padding-left:10px;padding-right:10px;margin:0 -10px;border-radius:10px}
-.addons-grid img{transition:transform .8s cubic-bezier(.2,.8,.2,1)}
-.addons-grid img:hover{transform:rotate(-1deg) scale(1.02)}
-
-/* form feedback */
-.seg span{transition:background .15s,border-color .15s,transform .35s cubic-bezier(.34,1.56,.64,1)}
-.seg label:hover span{transform:translateY(-2px)}
-.seg input:checked+span{animation:pick .4s cubic-bezier(.34,1.56,.64,1)}
-@keyframes pick{0%{transform:scale(.9)}100%{transform:scale(1)}}
-.total b.bump{animation:bump .45s cubic-bezier(.34,1.56,.64,1)}
-@keyframes bump{0%{transform:scale(1)}40%{transform:scale(1.18) rotate(-3deg)}100%{transform:scale(1)}}
-.stepper button{transition:transform .2s cubic-bezier(.34,1.56,.64,1),background .2s}
-.stepper button:active{transform:scale(.85)}
-.faq details{transition:background .2s}
-.faq details:hover{background:var(--sky-lt)}
-
-/* ---------- PHONES / TABLETS ---------- */
-@media (max-width:1100px){
-  .band,.how,footer{padding-left:32px;padding-right:32px}
-  .site-head,.hero-body{padding-left:32px;padding-right:32px}
-  .site-head nav{gap:18px}
-  .menu-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}
-  .steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:96px}
-  .book-grid{grid-template-columns:minmax(0,1fr)}
-  .summary{position:relative;top:0}
-}
-@media (max-width:860px){
-  .site-head nav a:not(.btn){display:none}
-  .site-head nav{padding:6px;background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
-  .pk-grid{grid-template-columns:minmax(0,1fr);gap:40px}
-  .pk.lg{--base:0px}
-  .addons-grid{grid-template-columns:minmax(0,1fr);gap:28px}
-  .gal-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-  .gal-grid figure:first-child{grid-row:auto;grid-column:1/-1}
-  .gal-grid figure:first-child img{aspect-ratio:4/3}
-  .gal-grid figure:last-child{grid-column:1/-1}
-  .gal-grid figure:last-child img{aspect-ratio:4/3}
-  .foot{grid-template-columns:auto 1fr}
-  .foot .btn{grid-column:1/-1;justify-self:start}
-}
-@media (max-width:760px){
-  .hero-wrap{height:320vh}
-  .hero{background:var(--pale)}
-  .hero-grid{grid-template-rows:auto minmax(0,1fr)}
-  .hero-body{padding-top:14px!important}
-  .site-head{padding:14px 20px}
-  .hero-logo{width:142px;margin-top:-4px;box-shadow:0 10px 24px -10px rgba(13,59,102,.4)}
-  .site-head{position:absolute;top:0;right:0;left:auto}
-  .site-head nav a.btn{padding:11px 18px;font-size:15px}
-  .hero-body{padding:0 20px 16px}
-  .copy{gap:12px}
-  .copy p{font-size:16px}
-  .cta-row .btn{font-size:17px;padding:15px 26px}
-  .cta-row small{font-size:14px}
-  .media{display:block;position:relative;margin:0 12px 60px;border-radius:24px;overflow:hidden}
-  .media .frames{position:absolute;inset:0}
-  .media .frames img{object-position:66% 50%}
-  .hero>.frames,.scrim{display:none}
-  #sticker{display:none}
-  .sticker-n{display:block;left:14px;top:16px;font-size:15px;padding:10px 14px;transform-origin:left top}
-  .cue{bottom:14px;font-size:14px}
-  .band{padding:64px 20px}
-  .how{padding:88px 20px 72px}
-  .how h2{font-size:40px}
-  .steps{grid-template-columns:minmax(0,1fr);gap:84px;padding-left:44px;margin-top:84px}
-  .num{font-size:96px;top:-56px}
-  .badge{right:-6px}
-  .menu-grid{grid-template-columns:minmax(0,1fr)}
-  .save{right:-4px}
-  .row,.qty-grid{grid-template-columns:minmax(0,1fr)}
-  fieldset{padding:22px 18px}
-  footer{padding:48px 20px 32px}
-}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  [data-reveal],.hero-logo,.copy h1 span,.copy p,.cta-row{opacity:1!important;transform:none!important;clip-path:none!important;transition:none!important}
-  .ribbon-track,.save,.btn::before{animation:none!important}
-  .squiggle path{stroke-dashoffset:0!important;transition:none!important}
-  .pk,.pk:hover{transform:none!important}
-  .pk-drips{transition:none}
-  .hero-wrap{height:auto}
-  .hero{position:relative;height:auto;min-height:100vh;min-height:100svh}
-  .hero-grid{min-height:100vh;min-height:100svh}
-  .cue{display:none}
-  .card{opacity:1;transform:none;transition:none}
-  .burst{display:none}
-  .btn,.seg span{transition:none}
-}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-
-<!-- ======================= HERO ======================= -->
+<body class="page-home">
 <div class="hero-wrap" id="top">
   <section class="hero" aria-label="B's Sweet Treats">
     <div class="frames" id="framesWide" aria-hidden="true"></div>
     <div class="scrim" aria-hidden="true"></div>
     <div class="hero-grid">
       <header class="site-head">
-        <nav aria-label="Main">
-          <a href="#packages">Packages</a>
-          <a href="#menu">By the dozen</a>
-          <a href="#addons">Add-ons</a>
-          <a href="#how">How it works</a>
-          <a href="#faq">FAQ</a>
-          <a class="btn" href="#book">Book an order</a>
-        </nav>
+        <nav aria-label="Main"><div class="links" id="navLinks"><a href="./" aria-current="page">Home</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a class="mob-only" href="book.html">Book an order</a></div><a class="btn" href="book.html">Book an order</a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="navLinks"><i aria-hidden="true"></i>Menu</button></nav>
       </header>
       <div class="hero-body">
         <div class="copy">
           <img class="hero-logo" src="logo.png" alt="B's Sweet Treats logo" width="720" height="720">
           <h1><span>Dipped</span><span>to order.</span></h1>
-          <p>Oreos, pretzels, cake pops and Rice Krispies treats in white or milk chocolate, finished in your party colours. Pickup in North Aurora / Batavia.</p>
+          <p class="lead">Custom dipped treats, handmade for your celebration.</p>
+          <p>Oreos, pretzels, cake pops and Rice Krispies treats, hand-dipped in white or milk chocolate and finished in your colors. Pickup or local delivery in North Aurora and Batavia.</p>
           <div class="cta-row">
-            <a class="btn" href="#book">Book an order</a>
-            <small>Book 7 days ahead to skip the $25 rush fee</small>
+            <a class="btn" href="book.html">Book an order</a>
+            <a class="link" href="pricing.html">See pricing</a>
           </div>
         </div>
       </div>
       <div class="media" id="mediaNarrow">
         <div class="frames" id="framesNarrow" aria-hidden="true"></div>
-        <div class="sticker sticker-n" aria-hidden="true">Your colours,<b>your party.</b></div>
+        <div class="sticker sticker-n" aria-hidden="true">Your colors,<b>your party.</b></div>
       </div>
     </div>
-    <div class="sticker" id="sticker" aria-hidden="true">Your colours,<b>your party.</b></div>
+    <div class="sticker" id="sticker" aria-hidden="true">Your colors,<b>your party.</b></div>
     <div class="cue" id="cue" aria-hidden="true">
       <svg viewBox="0 0 16 22"><path d="M8 1 C8 1 2 9 2 14 a6 6 0 0 0 12 0 C14 9 8 1 8 1Z" fill="#642305"/><ellipse cx="6" cy="14" rx="1.6" ry="3" fill="#fff" opacity=".35"/></svg>
       Scroll to dip
@@ -435,126 +48,27 @@ footer{background:var(--choc-dk);color:var(--cream);padding:64px 64px 40px}
   </section>
 </div>
 
-<div class="ribbon" aria-hidden="true"><div class="ribbon-track"><span>Dipped Oreos<svg viewBox='0 0 30 12' aria-hidden='true'><rect x='3' y='3' width='24' height='6' rx='3' fill='#6EC8F5' transform='rotate(-18 15 6)'/></svg></span><span>Pretzel rods<svg viewBox='0 0 30 12' aria-hidden='true'><rect x='3' y='3' width='24' height='6' rx='3' fill='#6EC8F5' transform='rotate(-18 15 6)'/></svg></span><span>Cake pops<svg viewBox='0 0 30 12' aria-hidden='true'><rect x='3' y='3' width='24' height='6' rx='3' fill='#6EC8F5' transform='rotate(-18 15 6)'/></svg></span><span>Rice Krispies treats<svg viewBox='0 0 30 12' aria-hidden='true'><rect x='3' y='3' width='24' height='6' rx='3' fill='#6EC8F5' transform='rotate(-18 15 6)'/></svg></span><span>Blue marble<svg viewBox='0 0 30 12' aria-hidden='true'><rect x='3' y='3' width='24' height='6' rx='3' fill='#6EC8F5' transform='rotate(-18 15 6)'/></svg></span><span>Gold splatter<svg viewBox='0 0 30 12' aria-hidden='true'><rect x='3' y='3' width='24' height='6' rx='3' fill='#6EC8F5' transform='rotate(-18 15 6)'/></svg></span><span>Sprinkles<svg viewBox='0 0 30 12' aria-hidden='true'><rect x='3' y='3' width='24' height='6' rx='3' fill='#6EC8F5' transform='rotate(-18 15 6)'/></svg></span><span>Made to order<svg viewBox='0 0 30 12' aria-hidden='true'><rect x='3' y='3' width='24' height='6' rx='3' fill='#6EC8F5' transform='rotate(-18 15 6)'/></svg></span><span>Dipped Oreos<svg viewBox='0 0 30 12' aria-hidden='true'><rect x='3' y='3' width='24' height='6' rx='3' fill='#6EC8F5' transform='rotate(-18 15 6)'/></svg></span><span>Pretzel rods<svg viewBox='0 0 30 12' aria-hidden='true'><rect x='3' y='3' width='24' height='6' rx='3' fill='#6EC8F5' transform='rotate(-18 15 6)'/></svg></span><span>Cake pops<svg viewBox='0 0 30 12' aria-hidden='true'><rect x='3' y='3' width='24' height='6' rx='3' fill='#6EC8F5' transform='rotate(-18 15 6)'/></svg></span><span>Rice Krispies treats<svg viewBox='0 0 30 12' aria-hidden='true'><rect x='3' y='3' width='24' height='6' rx='3' fill='#6EC8F5' transform='rotate(-18 15 6)'/></svg></span><span>Blue marble<svg viewBox='0 0 30 12' aria-hidden='true'><rect x='3' y='3' width='24' height='6' rx='3' fill='#6EC8F5' transform='rotate(-18 15 6)'/></svg></span><span>Gold splatter<svg viewBox='0 0 30 12' aria-hidden='true'><rect x='3' y='3' width='24' height='6' rx='3' fill='#6EC8F5' transform='rotate(-18 15 6)'/></svg></span><span>Sprinkles<svg viewBox='0 0 30 12' aria-hidden='true'><rect x='3' y='3' width='24' height='6' rx='3' fill='#6EC8F5' transform='rotate(-18 15 6)'/></svg></span><span>Made to order<svg viewBox='0 0 30 12' aria-hidden='true'><rect x='3' y='3' width='24' height='6' rx='3' fill='#6EC8F5' transform='rotate(-18 15 6)'/></svg></span></div></div>
 
-<!-- ======================= PACKAGES ======================= -->
-<section class="band packages" id="packages">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Party packages</h2>
-      <p>Add marble, gold or silver splatter, sprinkles, molds or individual wrapping to any package.</p>
-    </div>
-    <div class="pk-grid">
-      <article class="pk">
-        <div class="pk-media"><svg class="pk-drips" viewBox="0 0 300 56" preserveAspectRatio="none" aria-hidden="true"><path fill="#642305" d="M0 0 H300 V14 C290 14 286 18 286 30 C286 40 274 40 274 30 C274 20 268 14 256 14 C236 14 232 18 232 44 C232 56 216 56 216 44 C216 20 210 14 196 14 C176 14 172 16 172 24 C172 32 162 32 162 24 C162 16 156 14 140 14 C118 14 112 18 112 36 C112 48 96 48 96 36 C96 18 92 14 76 14 C60 14 56 18 56 26 C56 34 44 34 44 26 C44 18 40 14 26 14 C14 14 10 18 10 22 C10 28 0 28 0 22Z"/></svg><img src="img/pkg-small.webp" alt="White bakery box of chocolate-dipped pretzels and Oreos with baby blue drizzle" loading="lazy" width="1168" height="880"></div>
-        <div class="pk-body">
-          <div class="pk-top"><h3>Small</h3><span class="price">$85</span></div>
-          <p class="pk-items">24 dipped pretzels<br>24 dipped Oreos</p>
-          <p class="pk-note">Save $15 against buying by the dozen</p>
-          <a class="btn" href="#book" data-pick="small">Book Small</a>
-        </div>
-      </article>
-      <article class="pk">
-        <div class="pk-media"><svg class="pk-drips" viewBox="0 0 300 56" preserveAspectRatio="none" aria-hidden="true"><path fill="#642305" d="M0 0 H300 V14 C290 14 286 18 286 30 C286 40 274 40 274 30 C274 20 268 14 256 14 C236 14 232 18 232 44 C232 56 216 56 216 44 C216 20 210 14 196 14 C176 14 172 16 172 24 C172 32 162 32 162 24 C162 16 156 14 140 14 C118 14 112 18 112 36 C112 48 96 48 96 36 C96 18 92 14 76 14 C60 14 56 18 56 26 C56 34 44 34 44 26 C44 18 40 14 26 14 C14 14 10 18 10 22 C10 28 0 28 0 22Z"/></svg><img src="img/pkg-medium.webp" alt="Serving board of dipped pretzels, Oreos and Rice Krispies treats" loading="lazy" width="1168" height="880"></div>
-        <div class="pk-body">
-          <div class="pk-top"><h3>Medium</h3><span class="price">$110</span></div>
-          <p class="pk-items">24 dipped pretzels<br>24 dipped Oreos<br>12 Rice Krispies treats</p>
-          <p class="pk-note">Save $15 against buying by the dozen</p>
-          <a class="btn" href="#book" data-pick="medium">Book Medium</a>
-        </div>
-      </article>
-      <article class="pk lg">
-        <div class="save"><span>Save</span><span>$28</span></div>
-        <div class="pk-media"><svg class="pk-drips" viewBox="0 0 300 56" preserveAspectRatio="none" aria-hidden="true"><path fill="#3A1406" d="M0 0 H300 V14 C290 14 286 18 286 30 C286 40 274 40 274 30 C274 20 268 14 256 14 C236 14 232 18 232 44 C232 56 216 56 216 44 C216 20 210 14 196 14 C176 14 172 16 172 24 C172 32 162 32 162 24 C162 16 156 14 140 14 C118 14 112 18 112 36 C112 48 96 48 96 36 C96 18 92 14 76 14 C60 14 56 18 56 26 C56 34 44 34 44 26 C44 18 40 14 26 14 C14 14 10 18 10 22 C10 28 0 28 0 22Z"/></svg><img src="img/pkg-large.webp" alt="Dessert spread with marble cake pops on a stand and a board of dipped treats" loading="lazy" width="1168" height="880"></div>
-        <div class="pk-body">
-          <div class="pk-top"><h3>Large</h3><span class="price">$135</span></div>
-          <p class="pk-items">24 dipped pretzels<br>24 dipped Oreos<br>12 Rice Krispies treats<br>12 cake pops</p>
-          <p class="pk-note">The most for your party</p>
-          <a class="btn" href="#book" data-pick="large">Book Large</a>
-        </div>
-      </article>
-    </div>
-    <p class="pk-foot">Pretzels come as rods or traditional twists. Every package comes in white or milk chocolate, with two colours included.</p>
-  </div>
-</section>
-
-<!-- ======================= MENU ======================= -->
-<section class="band menu" id="menu">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>By the dozen</h2>
-      <p>Build your own mix. Every treat comes in white or milk chocolate, priced per dozen.</p>
-    </div>
-    <div class="menu-grid">
-      <article class="treat">
-        <img src="img/treat-oreos.webp" alt="Dipped Oreos in milk and white chocolate with blue drizzle" loading="lazy" width="1168" height="880">
-        <h3>Dipped Oreos</h3>
-        <div class="per">$25 <small>per dozen</small></div>
-      </article>
-      <article class="treat">
-        <img src="img/treat-pretzels.webp" alt="Dipped pretzel rods and twists with blue drizzle" loading="lazy" width="1168" height="880">
-        <h3>Dipped pretzels</h3>
-        <div class="per">$25 <small>per dozen</small></div>
-        <div class="chips"><span>Rods</span><span>Traditional twists</span></div>
-      </article>
-      <article class="treat">
-        <img src="img/treat-cakepops.webp" alt="Cake pops in blue marble, chocolate and sprinkles on a display stand" loading="lazy" width="1168" height="880">
-        <h3>Cake pops</h3>
-        <div class="per">$38 <small>per dozen</small></div>
-        <div class="chips"><span>Vanilla</span><span>Chocolate</span><span>Funfetti</span><span>Red velvet</span><span>Strawberry</span></div>
-      </article>
-      <article class="treat">
-        <img src="img/treat-rkt.webp" alt="Rice Krispies treats dipped in milk and white chocolate" loading="lazy" width="1168" height="880">
-        <h3>Dipped Rice Krispies treats</h3>
-        <div class="per">$25 <small>per dozen</small></div>
-      </article>
-    </div>
-    <div class="menu-note"><span class="dot"><i style="background:#F6EEE3;box-shadow:inset 0 0 0 1px #E2D3C0"></i><i style="background:#7A4A2A"></i></span>White or milk chocolate can be chosen for every treat.</div>
-  </div>
-</section>
-
-<!-- ======================= ADD-ONS ======================= -->
-<section class="band addons" id="addons">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Finishes and add-ons</h2>
-      <p>Priced per dozen when you order by the dozen, or once per package.</p>
-    </div>
-    <div class="addons-grid">
-      <img src="img/finishes.webp" alt="Four cake pops showing marble, gold splatter, sprinkles and individual wrapping" loading="lazy" width="1344" height="752">
-      <ul class="price-list">
-        <li><span>Marble</span><b>+$7</b></li>
-        <li><span>Gold / silver splatter</span><b>+$3</b></li>
-        <li><span>Sprinkles / pearls</span><b>+$3</b></li>
-        <li><span>Molds<small>Depends on the treat</small></span><b>+$5–$7</b></li>
-        <li><span>Individually wrapped</span><b>+$10</b></li>
-        <li><span>3+ colours<small>2 colours are included</small></span><b>+$10</b></li>
-        <li><span>Custom designs<small>B prices these with you</small></span><b>Quoted</b></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ======================= GALLERY ======================= -->
 <section class="band gallery" id="gallery">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Made for your party</h2>
-      <p>Birthdays, showers, weddings and graduations, finished in the colours you choose.</p>
+      <h2>Made for your next event</h2>
+      <p>Birthdays, showers, weddings and graduations, finished in the colors you choose.</p>
     </div>
     <div class="gal-grid">
       <figure><img src="img/event-birthday.webp" alt="Birthday dessert table with blue and white balloons and dipped treats" loading="lazy" width="1168" height="880"><figcaption>Birthdays</figcaption></figure>
       <figure><img src="img/event-shower.webp" alt="Baby shower table with blue flowers, cake pops and dipped pretzels" loading="lazy" width="1168" height="880"><figcaption>Baby showers</figcaption></figure>
-      <figure><img src="img/event-wedding.webp" alt="Wedding favour table with individually wrapped cake pops and Oreos" loading="lazy" width="1168" height="880"><figcaption>Wedding favours</figcaption></figure>
+      <figure><img src="img/event-wedding.webp" alt="Wedding favour table with individually wrapped cake pops and Oreos" loading="lazy" width="1168" height="880"><figcaption>Wedding favors</figcaption></figure>
       <figure><img src="img/event-grad.webp" alt="Graduation dessert table in navy and gold with dipped treats" loading="lazy" width="1168" height="880"><figcaption>Graduations</figcaption></figure>
     </div>
     <p class="gal-note">Sample photos. B's own party photos are coming soon.</p>
   </div>
 </section>
 
+
 <section class="how" id="how">
   <svg class="drip-edge" viewBox="0 0 1440 96" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
-    <path fill="#EAF7FE" d="M0 0 H1440 V28 Q1410 40 1380 28 T1320 30 Q1290 26 1268 32 C1262 34 1260 40 1260 70 C1260 84 1240 84 1240 70 C1240 40 1236 34 1226 30 Q1180 22 1140 32 T1050 30 Q1010 24 994 30 C988 34 986 44 986 82 C986 96 966 96 966 82 C966 44 962 34 950 30 Q900 22 860 34 T760 30 Q700 24 640 30 C626 32 622 38 622 60 C622 72 604 72 604 60 C604 40 598 32 586 30 Q520 24 470 34 T370 30 Q320 24 280 30 C270 34 268 42 268 76 C268 90 248 90 248 76 C248 42 244 34 232 30 Q160 22 110 34 T0 30 Z"/>
+    <path fill="#EAEEF3" d="M0 0 H1440 V28 Q1410 40 1380 28 T1320 30 Q1290 26 1268 32 C1262 34 1260 40 1260 70 C1260 84 1240 84 1240 70 C1240 40 1236 34 1226 30 Q1180 22 1140 32 T1050 30 Q1010 24 994 30 C988 34 986 44 986 82 C986 96 966 96 966 82 C966 44 962 34 950 30 Q900 22 860 34 T760 30 Q700 24 640 30 C626 32 622 38 622 60 C622 72 604 72 604 60 C604 40 598 32 586 30 Q520 24 470 34 T370 30 Q320 24 280 30 C270 34 268 42 268 76 C268 90 248 90 248 76 C248 42 244 34 232 30 Q160 22 110 34 T0 30 Z"/>
   </svg>
   <h2>How ordering works</h2>
 
@@ -608,7 +122,7 @@ footer{background:var(--choc-dk);color:var(--cream);padding:64px 64px 40px}
         <rect x="62" y="4" width="32" height="16" rx="8" fill="#6EC8F5"/>
         <text x="78" y="16" text-anchor="middle" font-family="Familjen Grotesk, sans-serif" font-weight="700" font-size="10" fill="#0D3B66">Zelle</text>
       </svg>
-      <p>Pay a 50% deposit by Zelle, and B starts on your treats.</p>
+      <p>Pay a 50% non-refundable deposit by Zelle, and B starts on your treats.</p>
     </div>
 
     <div class="card">
@@ -622,485 +136,59 @@ footer{background:var(--choc-dk);color:var(--cream);padding:64px 64px 40px}
         <path d="M76 6 C64 6 58 16 62 26 C66 36 76 46 76 46 C76 46 86 36 90 26 C94 16 88 6 76 6Z" fill="#642305"/>
         <circle cx="76" cy="22" r="6" fill="#FFFFFF"/>
       </svg>
-      <p>Pick up in North Aurora / Batavia. Delivery is coming soon.</p>
-      <span class="pill">Delivery coming soon</span>
+      <p>Pick up in North Aurora / Batavia, or have your treats delivered.</p>
+      <span class="pill">Delivery fee based on distance</span>
     </div>
   </div>
 
   <div class="how-end">
-    <a class="btn" href="#book">Book an order</a>
+    <a class="btn" href="book.html">Book an order</a>
     <p>Book 7 days ahead to skip the $25 rush fee</p>
   </div>
 </section>
 
-<!-- ======================= ORDER FORM ======================= -->
-<section class="band book" id="book">
+
+<section class="band creations" id="gallery">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Book an order</h2>
-      <p>Tell B what you need. She'll email you a quote with your final price, and a 50% Zelle deposit gets your treats started.</p>
+      <h2>Gallery</h2>
+      <p>A look at treats B has dipped for recent orders.</p>
     </div>
-
-    <div class="book-grid" id="bookGrid">
-      <form id="orderForm" novalidate>
-        <fieldset>
-          <legend>Your event</legend>
-          <div class="row">
-            <div class="field">
-              <label for="evDate">Event date</label>
-              <input type="date" id="evDate" name="event_date" required>
-            </div>
-            <div class="field">
-              <label for="evType">Event type</label>
-              <select id="evType" name="event_type">
-                <option>Birthday</option><option>Baby shower</option><option>Bridal shower</option><option>Wedding</option><option>Graduation</option><option>Holiday party</option><option>Work event</option><option>Other</option>
-              </select>
-            </div>
-          </div>
-          <div class="rush hidden" id="rushMsg" role="status"></div>
-          <div class="field">
-            <label for="pickup">Preferred pickup time <span class="hint">(pickup in North Aurora / Batavia)</span></label>
-            <input type="text" id="pickup" name="pickup_time" placeholder="For example, the morning of the event">
-          </div>
-        </fieldset>
-
-        <fieldset>
-          <legend>Your treats</legend>
-          <div class="field">
-            <span class="lbl" id="modeLbl">How would you like to order?</span>
-            <div class="seg" role="radiogroup" aria-labelledby="modeLbl">
-              <label><input type="radio" name="mode" value="package" checked><span>Party package</span></label>
-              <label><input type="radio" name="mode" value="dozen"><span>By the dozen</span></label>
-            </div>
-          </div>
-
-          <div class="field" id="pkgBox">
-            <span class="lbl" id="pkgLbl">Package</span>
-            <div class="seg" role="radiogroup" aria-labelledby="pkgLbl">
-              <label><input type="radio" name="package" value="small"><span>Small <em>$85</em></span></label>
-              <label><input type="radio" name="package" value="medium"><span>Medium <em>$110</em></span></label>
-              <label><input type="radio" name="package" value="large"><span>Large <em>$135</em></span></label>
-            </div>
-          </div>
-
-          <div class="field hidden" id="dozBox">
-            <span class="lbl">Dozens of each</span>
-            <div class="qty-grid" id="qtyGrid"></div>
-          </div>
-
-          <div class="field" id="pretzelBox">
-            <span class="lbl" id="pzLbl">Pretzel style</span>
-            <div class="seg" role="radiogroup" aria-labelledby="pzLbl">
-              <label><input type="radio" name="pretzel_style" value="Rods" checked><span>Rods</span></label>
-              <label><input type="radio" name="pretzel_style" value="Traditional twists"><span>Traditional twists</span></label>
-              <label><input type="radio" name="pretzel_style" value="Mix of both"><span>Mix of both</span></label>
-            </div>
-          </div>
-
-          <div class="field hidden" id="flavourBox">
-            <span class="lbl" id="flLbl">Cake pop flavours <span class="hint">(pick any)</span></span>
-            <div class="seg" aria-labelledby="flLbl">
-              <label><input type="checkbox" name="flavours" value="Vanilla"><span>Vanilla</span></label>
-              <label><input type="checkbox" name="flavours" value="Chocolate"><span>Chocolate</span></label>
-              <label><input type="checkbox" name="flavours" value="Funfetti"><span>Funfetti</span></label>
-              <label><input type="checkbox" name="flavours" value="Red velvet"><span>Red velvet</span></label>
-              <label><input type="checkbox" name="flavours" value="Strawberry"><span>Strawberry</span></label>
-            </div>
-          </div>
-
-          <div class="field">
-            <span class="lbl" id="chLbl">Chocolate</span>
-            <div class="seg" role="radiogroup" aria-labelledby="chLbl">
-              <label><input type="radio" name="chocolate" value="Milk chocolate" checked><span>Milk</span></label>
-              <label><input type="radio" name="chocolate" value="White chocolate"><span>White</span></label>
-              <label><input type="radio" name="chocolate" value="Mix of both"><span>Mix of both</span></label>
-            </div>
-          </div>
-        </fieldset>
-
-        <fieldset>
-          <legend>How it looks</legend>
-          <div class="row">
-            <div class="field">
-              <label for="colours">Your colours</label>
-              <input type="text" id="colours" name="colours" placeholder="For example, baby blue and silver">
-            </div>
-            <div class="field">
-              <span class="lbl" id="ncLbl">How many colours?</span>
-              <div class="seg" role="radiogroup" aria-labelledby="ncLbl">
-                <label><input type="radio" name="colour_count" value="1-2" checked><span>1–2 <em>included</em></span></label>
-                <label><input type="radio" name="colour_count" value="3+"><span>3 or more <em>+$10</em></span></label>
-              </div>
-            </div>
-          </div>
-          <div class="field">
-            <span class="lbl" id="fnLbl">Finishes and add-ons <span class="hint" id="perHint">(once per package)</span></span>
-            <div class="seg" aria-labelledby="fnLbl">
-              <label><input type="checkbox" name="addons" value="marble"><span>Marble <em>+$7</em></span></label>
-              <label><input type="checkbox" name="addons" value="splatter"><span>Gold / silver splatter <em>+$3</em></span></label>
-              <label><input type="checkbox" name="addons" value="sprinkles"><span>Sprinkles / pearls <em>+$3</em></span></label>
-              <label><input type="checkbox" name="addons" value="molds"><span>Molds <em>+$5–$7</em></span></label>
-              <label><input type="checkbox" name="addons" value="wrapped"><span>Individually wrapped <em>+$10</em></span></label>
-            </div>
-          </div>
-          <div class="field">
-            <span class="lbl" id="cdLbl">Custom design?</span>
-            <div class="seg" role="radiogroup" aria-labelledby="cdLbl">
-              <label><input type="radio" name="custom" value="no" checked><span>No</span></label>
-              <label><input type="radio" name="custom" value="yes"><span>Yes, I have an idea</span></label>
-            </div>
-          </div>
-          <div class="field hidden" id="customBox">
-            <label for="customText">Describe your design</label>
-            <textarea id="customText" name="custom_design" placeholder="Theme, characters, lettering, anything B should know"></textarea>
-            <span class="hint">B prices custom designs after talking it through with you.</span>
-          </div>
-          <div class="field">
-            <span class="lbl">Inspiration photos <span class="hint">(optional, up to 4)</span></span>
-            <label class="drop" for="photos"><input type="file" id="photos" accept="image/*" multiple>Add photos of looks you love</label>
-            <div class="thumbs" id="thumbs"></div>
-          </div>
-        </fieldset>
-
-        <fieldset>
-          <legend>Your details</legend>
-          <div class="row">
-            <div class="field"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" required></div>
-            <div class="field"><label for="phone">Phone</label><input type="tel" id="phone" name="phone" autocomplete="tel" required></div>
-          </div>
-          <div class="field"><label for="email">Email <span class="hint">(B sends your quote here)</span></label><input type="email" id="email" name="email" autocomplete="email" required></div>
-          <div class="field"><label for="notes">Anything else?</label><textarea id="notes" name="notes" placeholder="Allergies, how many guests, questions for B"></textarea></div>
-          <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label for="company">Company</label><input type="text" id="company" name="company" tabindex="-1" autocomplete="off"></div>
-          <p class="err hidden" id="formErr" role="alert"></p>
-        </fieldset>
-      </form>
-
-      <aside class="summary" aria-live="polite">
-        <h3>Your starting estimate</h3>
-        <ul class="sum-lines" id="sumLines"><li class="empty">Choose a package or some treats to see your estimate.</li></ul>
-        <div class="total"><span>Starting at</span><b id="sumTotal">$0</b></div>
-        <p class="small">B confirms your final price by email. Custom designs are priced with you. A 50% deposit by Zelle starts your order. Pickup in North Aurora / Batavia.</p>
-        <button class="btn" type="submit" form="orderForm" id="sendBtn">Send my order request</button>
-      </aside>
+    <!-- To add a photo: put it in the img folder and copy one <figure> line, changing the file name and description. -->
+    <div class="make-grid">
+      <figure><img src="img/treat-cakepops.webp" alt="Cake pops in blue marble, chocolate and sprinkles" loading="lazy" width="1168" height="880"></figure>
+      <figure><img src="img/pkg-small.webp" alt="Box of dipped pretzels and Oreos" loading="lazy" width="1168" height="880"></figure>
+      <figure><img src="img/treat-pretzels.webp" alt="Dipped pretzel rods and twists" loading="lazy" width="1168" height="880"></figure>
+      <figure><img src="img/treat-rkt.webp" alt="Dipped Rice Krispies treats" loading="lazy" width="1168" height="880"></figure>
+      <figure><img src="img/pkg-medium.webp" alt="Board of dipped pretzels, Oreos and Rice Krispies treats" loading="lazy" width="1168" height="880"></figure>
+      <figure><img src="img/treat-oreos.webp" alt="Dipped Oreos with blue drizzle" loading="lazy" width="1168" height="880"></figure>
+      <figure><img src="img/finishes.webp" alt="Cake pops in marble, splatter, sprinkles and wrapped" loading="lazy" width="1344" height="752"></figure>
+      <figure><img src="img/pkg-large.webp" alt="Dessert spread with cake pops and dipped treats" loading="lazy" width="1168" height="880"></figure>
     </div>
-
-    <div class="done hidden" id="doneBox" tabindex="-1">
-      <h3>Request ready</h3>
-      <p id="doneText"></p>
-      <p class="preview">Preview: sending switches on once B's email is connected, so this request wasn't sent.</p>
-      <button class="btn ghost" type="button" id="againBtn">Start another request</button>
+    <p class="gal-note">Sample photos. B's own photos are coming soon.</p>
+    <div class="see-more">
+      <a class="btn" href="pricing.html">See pricing and packages</a>
     </div>
   </div>
 </section>
 
-<!-- ======================= FAQ ======================= -->
-<section class="band faq" id="faq">
-  <div class="wrap">
-    <div class="sec-head"><h2>Good to know</h2></div>
-    <div class="faq-list">
-      <details><summary>How far ahead should I order?</summary><p>At least 7 days before your event. Orders with less than 7 days' notice add a $25 rush fee.</p></details>
-      <details><summary>How do I pay?</summary><p>B emails you a quote with your final price. A 50% deposit by Zelle confirms your order, and B starts making your treats once it arrives.</p></details>
-      <details><summary>Where do I pick up?</summary><p>Pickup is in the North Aurora / Batavia area. B shares the exact pickup details with your quote.</p></details>
-      <details><summary>Do you deliver?</summary><p>Not yet. Delivery is coming soon.</p></details>
-      <details><summary>Can I get a custom design?</summary><p>Yes. Describe your idea and add inspiration photos in your request. Custom designs are priced after B talks the design through with you.</p></details>
-      <details><summary>What's included in the price?</summary><p>Your choice of white or milk chocolate and up to two colours. Three or more colours, marble, splatter, sprinkles, molds and individual wrapping are add-ons.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- ======================= FOOTER ======================= -->
 <footer>
   <div class="wrap">
     <div class="foot">
       <img src="logo.png" alt="B's Sweet Treats logo" loading="lazy">
       <div>
         <h2>Sweet treats made to indulge.</h2>
-        <p>Dipped treats made to order. Pickup in North Aurora / Batavia, Illinois.</p>
+        <p>Chocolate-dipped treats made to order. Pickup or local delivery from North Aurora / Batavia, Illinois.</p>
       </div>
-      <a class="btn" href="#book">Book an order</a>
+      <a class="btn" href="book.html">Book an order</a>
     </div>
     <div class="foot-base">
-      <span>&copy; 2026 B's Sweet Treats</span>
-      <span>Order at least 7 days ahead &middot; 50% deposit by Zelle</span>
+      <span>&copy; 2026 B's Sweet Treats</span><span class="foot-links"><a href="pricing.html">Pricing</a> <a href="book.html">Book an order</a> <a href="faq.html">FAQ</a></span>
+      <span>Order at least 7 days ahead &middot; 50% non-refundable deposit by Zelle</span>
     </div>
   </div>
 </footer>
 
-<script>
-{
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const $ = id => document.getElementById(id);
-const clamp = (v,a=0,b=1) => Math.min(b, Math.max(a, v));
-const smooth = (a,b,x) => { const t=clamp((x-a)/(b-a)); return t*t*(3-2*t); };
-const money = n => '$' + (Math.round(n*100)/100).toLocaleString('en-US',{minimumFractionDigits:n%1?2:0});
-
-/* ---------- hero frames ---------- */
-const FRAMES = 8;
-const ALTS = ['A hand holds a bare cake pop above a bowl of blue marble coating','The cake pop touches the marble surface','The hand twists the cake pop on the surface','The marble swirls up the cake pop','The cake pop is wrapped in blue marble','The cake pop lifts out with a drip','The hand turns the cake pop','The finished blue marble cake pop held up'];
-function buildFrames(box, idPrefix){
-  const imgs=[];
-  for(let i=0;i<FRAMES;i++){
-    const im=document.createElement('img');
-    im.src=`img/hero-0${i+1}.webp`; im.alt=''; im.decoding='async'; im.width=1920; im.height=1086;
-    if(i===0){im.className='f0';im.fetchPriority='high';}
-    box.appendChild(im); imgs.push(im);
-  }
-  return imgs;
-}
-const wideImgs = buildFrames($('framesWide'));
-const narrowImgs = buildFrames($('framesNarrow'));
-const stickers=[$('sticker'),document.querySelector('.sticker-n')], sticker=$('sticker'), cue=$('cue'), wrap=document.querySelector('.hero-wrap');
-
-function render(p){
-  const pos = p*(FRAMES-1), i = Math.min(FRAMES-2, Math.floor(pos)), f = pos - i;
-  const mix = smooth(.3,.7,f);
-  [wideImgs, narrowImgs].forEach(set=>{
-    set.forEach((im,k)=>{
-      let o = 0;
-      if(k===i) o = 1;
-      else if(k===i+1) o = mix;
-      im.style.opacity = o;
-      im.style.zIndex = k===i+1 ? 2 : (k===i ? 1 : 0);
-    });
-  });
-  const z = 1 + .06*p;
-  $('framesWide').style.transform = `scale(${z.toFixed(4)})`;
-  $('framesNarrow').style.transform = `scale(${z.toFixed(4)})`;
-  const s = smooth(.88,.96,p);
-  stickers.forEach(st=>{ st.style.opacity = s.toFixed(3); st.style.transform = `rotate(${st===sticker?8:-6}deg) scale(${(0.6+0.4*s + 0.06*Math.sin(s*Math.PI)).toFixed(3)})`; });
-  cue.classList.toggle('gone', p>.02);
-}
-
-/* ---------- how ordering works ---------- */
-const steps=$('steps'), cards=[...steps.querySelectorAll('.card')], pA=$('pipeA'), pB=$('pipeB');
-let anchors=[], len=0;
-const BURST=[[-46,-40,140,'#6EC8F5'],[-20,-58,-90,'#FFFFFF'],[16,-60,120,'#6EC8F5'],[44,-38,-150,'#FFFFFF'],[56,-6,80,'#6EC8F5'],[-58,-4,-60,'#FFFFFF'],[-32,-70,40,'#B4E5FC'],[34,-72,-30,'#B4E5FC']];
-cards.forEach(cd=>{const b=cd.querySelector('.burst');BURST.forEach(([dx,dy,r,c])=>{const i=document.createElement('i');i.style.cssText=`--dx:${dx}px;--dy:${dy}px;--r:${r}deg;background:${c}`;b.appendChild(i);});});
-function layoutPipe(){
-  const sr=steps.getBoundingClientRect();
-  const boxes=cards.map(c=>{const r=c.getBoundingClientRect();return {l:r.left-sr.left,t:r.top-sr.top,w:r.width,h:r.height};});
-  const vertical = boxes.length>1 && Math.abs(boxes[1].l-boxes[0].l)<4 && boxes[1].t>boxes[0].t+boxes[0].h-4;
-  let d='';
-  if(vertical){
-    const x=boxes[0].l-22, pts=boxes.map(b=>b.t+80), y0=pts[0]-60;
-    d=`M${x} ${y0}`; let y=y0;
-    pts.forEach(py=>{const mid=(y+py)/2; d+=` C${x+16} ${mid} ${x-16} ${mid} ${x} ${py}`; y=py;});
-    d+=` C${x+16} ${y+50} ${x-16} ${y+60} ${x} ${y+110}`;
-    anchors=pts.map(py=>(py-y0)/((y+110)-y0));
-  } else {
-    const pts=boxes.map(b=>({x:b.l+b.w/2,y:b.t+b.h/2}));
-    const start={x:pts[0].x-boxes[0].w/2-30,y:pts[0].y};
-    d=`M${start.x} ${start.y}`; let prev=start;
-    pts.forEach(pt=>{const mx=(prev.x+pt.x)/2;d+=` C${mx} ${prev.y-46} ${mx} ${pt.y+46} ${pt.x} ${pt.y}`;prev=pt;});
-    const last=pts[pts.length-1], end={x:last.x+boxes[boxes.length-1].w/2+30,y:last.y};
-    d+=` C${(last.x+end.x)/2} ${last.y-30} ${(last.x+end.x)/2} ${end.y+30} ${end.x} ${end.y}`;
-    const all=[start,...pts,end]; let acc=[0];
-    for(let k=1;k<all.length;k++)acc.push(acc[k-1]+Math.hypot(all[k].x-all[k-1].x,all[k].y-all[k-1].y));
-    anchors=pts.map((_,k)=>acc[k+1]/acc[acc.length-1]);
-  }
-  pA.setAttribute('d',d); pB.setAttribute('d',d);
-  len=pA.getTotalLength(); [pA,pB].forEach(p=>p.style.strokeDasharray=len);
-}
-function stepsUpdate(){
-  if(reduce){[pA,pB].forEach(p=>p.style.strokeDashoffset=0);cards.forEach(c=>c.classList.add('on'));return;}
-  const r=steps.getBoundingClientRect(), vh=innerHeight;
-  const prog=clamp((vh*.88-r.top)/(r.height*.95));
-  [pA,pB].forEach(p=>p.style.strokeDashoffset=(len*(1-prog)).toFixed(1));
-  cards.forEach((c,k)=>c.classList.toggle('on', prog>=anchors[k]-.02));
-}
-
-/* ---------- scroll loop ---------- */
-let ticking=false;
-function update(){
-  ticking=false;
-  if(!reduce){const r=wrap.getBoundingClientRect(), total=wrap.offsetHeight-innerHeight; render(total>0?clamp(-r.top/total):1);}
-  stepsUpdate();
-}
-addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
-addEventListener('resize',()=>{layoutPipe();update();});
-if(reduce) render(1);
-layoutPipe(); update();
-document.fonts && document.fonts.ready.then(()=>{layoutPipe();update();});
-addEventListener('load',()=>{layoutPipe();update();});
-
-/* ---------- order form ---------- */
-const PKG={small:{name:'Small package',price:85},medium:{name:'Medium package',price:110},large:{name:'Large package',price:135}};
-const ITEMS=[{id:'oreos',name:'Dipped Oreos',price:25},{id:'pretzels',name:'Dipped pretzels',price:25},{id:'cakepops',name:'Cake pops',price:38},{id:'rkt',name:'Rice Krispies treats',price:25}];
-const ADD={marble:{name:'Marble',lo:7,hi:7},splatter:{name:'Gold / silver splatter',lo:3,hi:3},sprinkles:{name:'Sprinkles / pearls',lo:3,hi:3},molds:{name:'Molds',lo:5,hi:7},wrapped:{name:'Individually wrapped',lo:10,hi:10}};
-const qty={oreos:0,pretzels:0,cakepops:0,rkt:0};
-const form=$('orderForm');
-$('qtyGrid').innerHTML=ITEMS.map(it=>`<div class="qty"><span class="name">${it.name}<small>$${it.price} per dozen</small></span><span class="stepper"><button type="button" data-q="${it.id}" data-d="-1" aria-label="One less dozen of ${it.name}">&minus;</button><output id="q-${it.id}" aria-live="polite">0</output><button type="button" data-q="${it.id}" data-d="1" aria-label="One more dozen of ${it.name}">+</button></span></div>`).join('');
-$('qtyGrid').addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(!b)return;const k=b.dataset.q;qty[k]=Math.max(0,Math.min(20,qty[k]+Number(b.dataset.d)));$('q-'+k).textContent=qty[k];calc();});
-
-// earliest no-rush date
-const today=new Date(); today.setHours(0,0,0,0);
-const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
-$('evDate').min=iso(today);
-const fmtDate=d=>d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
-
-function val(n){const el=form.querySelector(`[name="${n}"]:checked`);return el?el.value:'';}
-function vals(n){return [...form.querySelectorAll(`[name="${n}"]:checked`)].map(e=>e.value);}
-
-function state(){
-  const mode=val('mode'), pkg=val('package');
-  const dozens = mode==='dozen' ? ITEMS.reduce((s,it)=>s+qty[it.id],0) : 0;
-  const hasPretzel = mode==='package' ? !!pkg : qty.pretzels>0;
-  const hasPops = mode==='package' ? pkg==='large' : qty.cakepops>0;
-  return {mode,pkg,dozens,hasPretzel,hasPops};
-}
-function rushInfo(){
-  const v=$('evDate').value; if(!v) return null;
-  const [y,m,d]=v.split('-').map(Number); const ev=new Date(y,m-1,d);
-  const days=Math.round((ev-today)/864e5);
-  return {ev,days,rush:days<7};
-}
-function calc(){
-  const st=state(), lines=[]; let lo=0, hi=0;
-  $('pkgBox').classList.toggle('hidden', st.mode!=='package');
-  $('dozBox').classList.toggle('hidden', st.mode!=='dozen');
-  $('pretzelBox').classList.toggle('hidden', !st.hasPretzel);
-  $('flavourBox').classList.toggle('hidden', !st.hasPops);
-  $('perHint').textContent = st.mode==='package' ? '(once per package)' : '(per dozen)';
-  $('customBox').classList.toggle('hidden', val('custom')!=='yes');
-
-  let units=0;
-  if(st.mode==='package' && st.pkg){ const p=PKG[st.pkg]; lines.push([p.name,money(p.price)]); lo+=p.price; hi+=p.price; units=1; }
-  if(st.mode==='dozen'){ ITEMS.forEach(it=>{ if(qty[it.id]){ const c=qty[it.id]*it.price; lines.push([`${it.name} × ${qty[it.id]} doz`,money(c)]); lo+=c; hi+=c; } }); units=st.dozens; }
-  if(units>0){
-    const per = st.mode==='dozen' ? ` × ${units} doz` : '';
-    if(val('colour_count')==='3+'){ const c=10*units; lines.push(['3+ colours'+per,money(c)]); lo+=c; hi+=c; }
-    vals('addons').forEach(k=>{ const a=ADD[k]; const l=a.lo*units, h=a.hi*units; lines.push([a.name+per, l===h?money(l):`${money(l)}–${money(h)}`]); lo+=l; hi+=h; });
-    const r=rushInfo(); if(r&&r.rush&&r.days>=0){ lines.push(['Rush fee','$25']); lo+=25; hi+=25; }
-    if(val('custom')==='yes') lines.push(['Custom design','Quoted by B']);
-  }
-  $('sumLines').innerHTML = lines.length ? lines.map(([a,b])=>`<li><span>${a}</span><span>${b}</span></li>`).join('') : '<li class="empty">Choose a package or some treats to see your estimate.</li>';
-  $('sumTotal').textContent = lo===hi ? money(lo) : `${money(lo)}–${money(hi)}`;
-
-  const r=rushInfo(), box=$('rushMsg');
-  if(!r){box.classList.add('hidden');}
-  else{
-    box.classList.remove('hidden');
-    if(r.days<0){box.className='rush warn';box.textContent='That date has already passed. Please choose your event date.';}
-    else if(r.rush){box.className='rush warn';box.textContent=`That's ${r.days===0?'today':r.days===1?'tomorrow':r.days+' days away'}, so a $25 rush fee applies. B will confirm she can fit it in.`;}
-    else{box.className='rush ok';box.textContent=`That's ${r.days} days away, so there's no rush fee.`;}
-  }
-}
-form.addEventListener('input',calc); form.addEventListener('change',calc);
-
-document.querySelectorAll('[data-pick]').forEach(a=>a.addEventListener('click',()=>{
-  form.querySelector('[name="mode"][value="package"]').checked=true;
-  form.querySelector(`[name="package"][value="${a.dataset.pick}"]`).checked=true; calc();
-}));
-
-// inspiration photos: shrink in the browser so the email stays small
-const photos=[];
-$('photos').addEventListener('change',async e=>{
-  const files=[...e.target.files].slice(0,4-photos.length);
-  for(const f of files){
-    try{
-      const bmp=await createImageBitmap(f); const s=Math.min(1,1280/Math.max(bmp.width,bmp.height));
-      const c=document.createElement('canvas'); c.width=Math.round(bmp.width*s); c.height=Math.round(bmp.height*s);
-      c.getContext('2d').drawImage(bmp,0,0,c.width,c.height);
-      const blob=await new Promise(r=>c.toBlob(r,'image/jpeg',.8)); photos.push({name:f.name,blob});
-    }catch(err){}
-  }
-  $('thumbs').innerHTML=''; photos.forEach(p=>{const im=document.createElement('img');im.src=URL.createObjectURL(p.blob);im.alt='Inspiration photo '+p.name;$('thumbs').appendChild(im);});
-  e.target.value='';
-});
-
-form.addEventListener('submit',async e=>{
-  e.preventDefault();
-  const st=state(), errs=[];
-  if(!$('evDate').value) errs.push('your event date');
-  if(st.mode==='package'&&!st.pkg) errs.push('a package');
-  if(st.mode==='dozen'&&st.dozens===0) errs.push('at least one dozen');
-  if(!$('name').value.trim()) errs.push('your name');
-  if(!$('phone').value.trim()) errs.push('your phone number');
-  if(!/^\S+@\S+\.\S+$/.test($('email').value)) errs.push('a valid email');
-  const err=$('formErr');
-  if(errs.length){err.textContent='Please add '+errs.join(', ')+'.';err.classList.remove('hidden');err.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});return;}
-  err.classList.add('hidden');
-
-  const fd=new FormData(form);
-  fd.set('order_type', st.mode==='package' ? PKG[st.pkg].name : 'By the dozen');
-  ITEMS.forEach(it=>fd.set('dozen_'+it.id, st.mode==='dozen'?qty[it.id]:0));
-  fd.set('estimate',$('sumTotal').textContent);
-  const r=rushInfo(); fd.set('rush', r&&r.rush?'yes':'no');
-  photos.forEach((p,i)=>fd.append('photo_'+(i+1),p.blob,p.name));
-
-  let sent=false, preview=false;
-  const btn=$('sendBtn'); btn.disabled=true; btn.textContent='Sending…';
-  try{
-    const res=await fetch('/api/order',{method:'POST',body:fd});
-    if(res.ok) sent=true;
-    else if(res.status===404||res.status===405) preview=true;
-    else { const j=await res.json().catch(()=>({})); err.textContent=j.error||'Your request didn\'t send. Please try again in a minute.'; err.classList.remove('hidden'); }
-  }catch(_){ preview=true; }
-  btn.disabled=false; btn.textContent='Send my order request';
-  if(!sent&&!preview) return;
-  $('bookGrid').classList.add('hidden');
-  const done=$('doneBox'); done.classList.remove('hidden');
-  done.querySelector('h3').textContent = sent ? 'Request sent' : 'Request ready';
-  done.querySelector('.preview').classList.toggle('hidden', sent);
-  $('doneText').textContent=`Thanks, ${$('name').value.trim().split(' ')[0]}. B will email a quote to ${$('email').value.trim()} for your ${fmtDate(r.ev)} event. Your starting estimate is ${$('sumTotal').textContent}.`;
-  done.focus();
-});
-$('againBtn').addEventListener('click',()=>{ $('doneBox').classList.add('hidden'); $('bookGrid').classList.remove('hidden'); });
-calc();
-
-
-// centre the hero logo over the word "Dipped"
-const heroLogo=document.querySelector('.hero-logo'), dippedWord=document.querySelector('.copy h1 span');
-function alignLogo(){
-  const rg=document.createRange(); rg.selectNodeContents(dippedWord);
-  const w=rg.getBoundingClientRect().width, lw=heroLogo.getBoundingClientRect().width / (heroLogo.style.transform ? 1 : 1);
-  heroLogo.style.marginLeft=Math.max(0,(w-heroLogo.offsetWidth)/2).toFixed(1)+'px';
-}
-alignLogo(); addEventListener('resize',alignLogo); document.fonts&&document.fonts.ready.then(alignLogo); heroLogo.addEventListener('load',alignLogo);
-/* ---------- motion ---------- */
-requestAnimationFrame(()=>document.body.classList.add('loaded'));
-document.querySelectorAll('.sec-head h2').forEach(h=>{
-  h.insertAdjacentHTML('beforeend','<svg class="squiggle" viewBox="0 0 260 18" preserveAspectRatio="none" aria-hidden="true"><path d="M4 10 C24 2 40 2 60 10 S96 18 116 10 S152 2 172 10 S208 18 228 10 S250 4 256 8"/></svg>');
-});
-const groups=[['.sec-head',false],['.pk',true],['.treat',true],['.price-list li',true],['.addons-grid > img',false],['.menu-note',false],['.faq details',true],['.book fieldset',false],['.summary',false],['.foot > *',true],['.pk-foot',false],['.gal-note',false]];
-const revealEls=[];
-groups.forEach(([sel,stagger])=>{document.querySelectorAll(sel).forEach((el,k)=>{el.setAttribute('data-reveal','');if(stagger)el.style.setProperty('--i',k);revealEls.push(el);});});
-const counters=[...document.querySelectorAll('.pk .price')];
-function countUp(el){
-  const target=Number(el.textContent.replace(/\D/g,'')); if(reduce){return;}
-  const t0=performance.now(), dur=900;
-  (function tick(t){const k=Math.min(1,(t-t0)/dur), e=1-Math.pow(1-k,3); el.textContent='$'+Math.round(target*e); if(k<1) requestAnimationFrame(tick);})(t0);
-}
-const io=new IntersectionObserver(es=>es.forEach(e=>{
-  if(e.isIntersecting){
-    e.target.classList.add('in'); io.unobserve(e.target);
-    const pr=e.target.querySelector && e.target.querySelector('.pk .price, .price'); if(e.target.classList.contains('pk')&&pr) setTimeout(()=>countUp(pr), (Number(e.target.style.getPropertyValue('--i'))||0)*90+150);
-  }
-}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
-revealEls.forEach(el=>io.observe(el));
-const gal=document.querySelector('.gal-grid'), figs=[...gal.querySelectorAll('figure')];
-figs.forEach((f,k)=>{f.setAttribute('data-reveal','');f.style.setProperty('--i',k);});
-const gio=new IntersectionObserver(es=>{ if(es[0].isIntersecting){ figs.forEach(f=>f.classList.add('in')); gio.disconnect(); } },{threshold:.12});
-gio.observe(gal);
-
-// tilt + shine on package cards
-if(!reduce && matchMedia('(hover:hover)').matches){
-  document.querySelectorAll('.pk').forEach(card=>{
-    card.addEventListener('pointermove',e=>{
-      const r=card.getBoundingClientRect(), x=(e.clientX-r.left)/r.width, y=(e.clientY-r.top)/r.height;
-      card.style.setProperty('--ry',((x-.5)*7).toFixed(2)+'deg');
-      card.style.setProperty('--rx',((.5-y)*6).toFixed(2)+'deg');
-      card.style.setProperty('--mx',(x*100).toFixed(1)+'%');
-      card.style.setProperty('--my',(y*100).toFixed(1)+'%');
-    });
-    card.addEventListener('pointerleave',()=>{card.style.setProperty('--rx','0deg');card.style.setProperty('--ry','0deg');});
-  });
-}
-
-// estimate bump
-const totalEl=$('sumTotal'); let lastTotal=totalEl.textContent;
-new MutationObserver(()=>{ if(totalEl.textContent!==lastTotal){ lastTotal=totalEl.textContent; totalEl.classList.remove('bump'); void totalEl.offsetWidth; totalEl.classList.add('bump'); } }).observe(totalEl,{childList:true,characterData:true,subtree:true});
-}
-</script>
+<script src="site.js"></script>
 </body>
 </html>
